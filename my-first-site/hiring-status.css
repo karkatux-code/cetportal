@@ -1,0 +1,42 @@
+body {
+    position: relative;
+}
+
+/* Background image */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("cet.jpg.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25;
+    z-index: -2;
+}
+
+/* Watermark image */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("cet3.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.50;
+    z-index: -1;
+}
+
+
+#h1intro {
+    font-family : "Times New Roman";
+    text-align: center;
+    color: green;
+    margin-top: 40px;
+}
+#CETHIRESTATUS {
+    font-family : "Times New Roman";
+    text-align: center;
+    color: green;
+    font-size: 20px;
+    margin-top: 20px;
+}

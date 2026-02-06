@@ -1,0 +1,46 @@
+body {
+    position: relative;
+}
+
+/* Background image */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("tinyy.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25;
+    z-index: -2;
+    }
+
+/* Watermark image */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("tiny.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.50;
+    z-index: -1;
+}
+
+
+#tinyyeating {
+    background-color: lightpink;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+
+}
+#tinyyeatingacatleg {
+    background-color: red;
+    text-align: center;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+#tinyypoof {
+    text-align: center;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+
+}
